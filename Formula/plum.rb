@@ -3,22 +3,22 @@
 class Plum < Formula
   desc "Small, fast, memory-safe programming language"
   homepage "https://plum.elixpo.com"
-  version "2.3.0"
+  version "2.4.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/plumlang/plumlang/releases/download/v2.3.0/plum-2.3.0-macos-universal.tar.gz"
-    sha256 "fb5190ad7e7e00c70a2558e49ac7a946c6b67a1754a6f0961bee4671c591c996"
+    url "https://github.com/plumlang/plumlang/releases/download/v2.4.0/plum-2.4.0-macos-universal.tar.gz"
+    sha256 "651b96fec520fecdc981f904756e42a047587e7f0bb42342c092484c61eef39c"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/plumlang/plumlang/releases/download/v2.3.0/plum-2.3.0-linux-x86_64.tar.gz"
-      sha256 "86f4bb33872fa5b64c3ad15b76fb091cda4c3ef5d749436248fccc7b1a47bda0"
+      url "https://github.com/plumlang/plumlang/releases/download/v2.4.0/plum-2.4.0-linux-x86_64.tar.gz"
+      sha256 "c076ad646114a5679efb89b1fd56a1b3d8a85434cd07a3df8e68e38fcf201f3b"
     end
     on_arm do
-      url "https://github.com/plumlang/plumlang/releases/download/v2.3.0/plum-2.3.0-linux-arm64.tar.gz"
-      sha256 "77082cf0023bc05c636c90da125bfe3d24c0ce041a6559cbfac20e85644eeeec"
+      url "https://github.com/plumlang/plumlang/releases/download/v2.4.0/plum-2.4.0-linux-arm64.tar.gz"
+      sha256 "345910ee3eb6749d212c7f3fda0983a45b9c10fda7145840a817d2d35d36011e"
     end
   end
 
